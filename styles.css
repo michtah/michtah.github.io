@@ -1,0 +1,14 @@
+body {
+    font-family: "Cutive Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+
+    background-color: #d7d4bf;
+    color: #2d2d2d;
+}
+
+h1 {
+    font-weight: bolder;
+    font-size: large;
+    color: darkred;
+}
