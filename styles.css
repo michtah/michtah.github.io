@@ -1,7 +1,8 @@
 body {
-    font-family: "Cutive Mono", monospace;
-    font-weight: 600;
+    font-family: "Libertinus Mono", monospace;
+    font-weight: 500;
     font-style: normal;
+    font-size: 11pt;
 
     background-color: #d7d4bf;
     color: #2d2d2d;
@@ -9,6 +10,38 @@ body {
 
 h1 {
     font-weight: bolder;
-    font-size: large;
+    font-size: 20pt;
     color: darkred;
+}
+
+h2 {
+    font-weight: bolder;
+    font-size: 16pt;
+    color: rgb(59, 101, 0);
+}
+
+h3 {
+    font-weight: bolder;
+    font-size: 13pt;
+    color: rgb(0, 14, 145);
+}
+
+a {
+    color: #005d46;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #00c227;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #7a9300;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:visited {
+    color: #417668;
 }
